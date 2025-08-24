@@ -6,7 +6,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Style amélioré de la FAQ */
+/* Style de la FAQ */
 #faq-section .faq-item {
     border-bottom: 1px solid #7c7c7c;
     margin-bottom: 10px;
@@ -14,7 +14,7 @@ html {
     transition: border-bottom 0.3s ease-in-out;
 }
 
-/* Style des questions */
+/* Style questions */
 #faq-section .faq-question {
     background-color: transparent;
     color: black;
@@ -33,10 +33,10 @@ html {
 
 /* Effet hover */
 #faq-section .faq-question:hover {
-    background-color: rgba(0, 0, 0, 0.03); /* un léger gris au survol */
+    background-color: rgba(0, 0, 0, 0.03);
 }
 
-/* Réponse cachée avec animation fluide */
+/* Réponse cachée animation */
 #faq-section .faq-answer {
     background-color: transparent;
     color: black;
@@ -47,14 +47,13 @@ html {
     transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
 }
 
-/* Réponse affichée sans décalage */
 #faq-section .faq-answer.open {
     opacity: 1;
     max-height: 500px;
     padding: 15px 20px;
 }
 
-/* Animation plus fluide de l'icône */
+/* Animation de l'icône */
 #faq-section .faq-icon {
     transition: transform 0.3s ease-in-out;
 }
@@ -69,8 +68,7 @@ html {
     font-size: 2.5rem; 
     font-weight: medium;
   }
-  
-  /* Sous-titres et texte normal */
+
   .footer-text {
     font-family: 'Roboto', 'Helvetica Neue', sans-serif;
     font-size: 1.4rem; 
@@ -90,7 +88,7 @@ html {
     font-size: 1.4rem;
   }
   
-  /* Copyright et mentions légales (taille inchangée) */
+  /* Copyright et mentions légales */
   .footer-copyright {
     font-family: 'Roboto', sans-serif;
     font-size: 0.9rem;
