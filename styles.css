@@ -1,0 +1,119 @@
+:root {
+    --custom-green: rgb(183, 241, 168); 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Style amélioré de la FAQ */
+#faq-section .faq-item {
+    border-bottom: 1px solid #7c7c7c;
+    margin-bottom: 10px;
+    overflow: hidden; 
+    transition: border-bottom 0.3s ease-in-out;
+}
+
+/* Style des questions */
+#faq-section .faq-question {
+    background-color: transparent;
+    color: black;
+    padding: 20px;
+    text-align: left;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Effet hover */
+#faq-section .faq-question:hover {
+    background-color: rgba(0, 0, 0, 0.03); /* un léger gris au survol */
+}
+
+/* Réponse cachée avec animation fluide */
+#faq-section .faq-answer {
+    background-color: transparent;
+    color: black;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+/* Réponse affichée sans décalage */
+#faq-section .faq-answer.open {
+    opacity: 1;
+    max-height: 500px;
+    padding: 15px 20px;
+}
+
+/* Animation plus fluide de l'icône */
+#faq-section .faq-icon {
+    transition: transform 0.3s ease-in-out;
+}
+
+#faq-section .rotate-180 {
+    transform: rotate(180deg);
+}
+
+/* Titre principal */
+.footer-title {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    font-size: 2.5rem; 
+    font-weight: medium;
+  }
+  
+  /* Sous-titres et texte normal */
+  .footer-text {
+    font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+    font-size: 1.4rem; 
+  }
+
+  
+  /* Bouton */
+  .footer-button {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    font-size: 1.2rem;
+    font-weight: medium;
+  }
+  
+  /* Navigation */
+  .footer-nav a {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.4rem;
+  }
+  
+  /* Copyright et mentions légales (taille inchangée) */
+  .footer-copyright {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+  }
+  
+/* Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap');
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif;
+}
+
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.homemade-apple-regular {
+  font-family: "Homemade Apple", cursive;
+  font-weight: 400;
+  font-style: normal;
+}

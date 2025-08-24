@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepblock</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top" class="relative bg-[url('/img/background.png')] bg-cover bg-center h-screen bg-[rgba(240,248,255,0.6)]">
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 left-0 right-0 z-[100] bg-white/70 backdrop-blur-md shadow-sm">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-6 py-3">
+    <a href="#accueil" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="/img/deepblock-logo.png" class="h-11" alt="Logo" />
+    </a>
+    <button id="hamburger" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200">
+      <span class="sr-only">Open main menu</span>
+      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15" />
+      </svg>
+    </button>
+    <div id="navbar" class="hidden w-full md:block md:w-auto">
+      <ul class="text-lg flex flex-col p-4 md:p-0 mt-4 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0">
+        <li><a href="#top" class="block py-2 px-3 text-gray-800 md:p-0 hover:text-[rgb(0,0,100)] transition-colors">Accueil</a></li>
+        <li><a href="#formulaire" class="block py-2 px-3 text-gray-800 md:p-0 hover:text-[rgb(0,0,100)] transition-colors">Service</a></li>
+        <li><a href="#faq-section" class="block py-2 px-3 text-gray-800 md:p-0 hover:text-[rgb(0,0,100)] transition-colors">FAQ</a></li>
+        <li><a href="#customer-reviews" class="block py-2 px-3 text-gray-800 md:p-0 hover:text-[rgb(0,0,100)] transition-colors">Avis</a></li>
+        <li><a href="#footer" class="block py-2 px-3 text-gray-800 md:p-0 hover:text-[rgb(0,0,100)] transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="h-0 bg-gradient-to-b from-white/80 to-transparent"></div>
+</nav>
+
+
+<!-- CONTENU PRINCIPAL -->
+<div class="w-full h-[calc(100vh-80px)] relative bg-[#f5fbff] overflow-hidden flex items-center justify-center">
+
+  <!-- BG -->
+  <div class="absolute bottom-0 left-0 w-full h-auto z-0">
+    <img id="building-bg" src="/img/bgmappoint.png" 
+         alt="Bâtiments" 
+         class="w-full h-auto object-cover object-bottom transition-transform duration-500 ease-out" />   
+  </div>
+
+  <!-- CONTENU TEXTE -->
+  <div class="max-w-screen-xl w-full h-full mx-auto flex items-center justify-between px-6 md:px-12 relative z-10">
+    <!-- Texte -->
+    <div class="w-full lg:w-1/2 z-10">
+      <h1 class="text-5xl md:text-5xl font-bold text-[rgb(0,0,100)] font-outfit leading-tight">
+        Créer mon entreprise en France
+      </h1>
+      <h1 class="text-5xl md:text-5xl text-black font-outfit mb-6 leading-tight">
+        dès aujourd’hui
+      </h1>
+      <p class="text-lg text-gray-800 lilita-one-regular mb-6 max-w-md">
+        Dépôt de capital simplifié pour les entrepreneurs du monde entier – conformité règlementaire.
+      </p>
+      <a href="#formulaire">
+        <button class="mt-2 px-6 py-3 rounded-lg transition-all bg-[rgb(0,0,100)] text-white hover:bg-black">
+          Commencez maintenant
+        </button>
+      </a>
+
+      <!-- FAIRE LA REDIRECTION VERS L'IFRAME -->
+    </div>
+  </div>
+
+  <!-- IMAGE COUPLE  -->
+<img src="/img/couple1.png" alt="CouplE"
+     class="hidden md:block absolute bottom-0 right-0 z-10 
+            w-[300px] md:w-[500px] lg:w-[700px] xl:w-[1000px]
+            max-h-[100vh] object-contain pointer-events-none" />
+</div>
+
+  <!-- SECTION AVANTAGES-->
+<section class="w-full bg-white py-14 px-6 md:px-20">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+    <!-- Légal -->
+    <div class="flex flex-col items-center space-y-4">
+      <div class="text-[rgb(0,0,100)] text-4xl">
+        <i class="bi bi-shield-check"></i>
+      </div>
+      <h3 class="text-2xl font-bold text-[rgb(0,0,100)]">Conformité légale</h3>
+      <p class="text-gray-700 max-w-sm">Validation par des experts en droit français et international. Le montant de nos honoraires inclus la séquestration des fonds comme leur libération.</p>
+    </div>
+    <!-- Simple -->
+    <div class="flex flex-col items-center space-y-4">
+      <div class="text-[rgb(0,0,100)] text-4xl">
+        <i class="bi bi-lock-fill"></i>
+      </div>
+      <h3 class="text-2xl font-bold text-[rgb(0,0,100)]">Dépôt sécurisé</h3>
+      <p class="text-gray-700 max-w-sm">Séquestre du capital sur des comptes réglementés auprès de la Caisse des Dépôts et Consignations par notre Notaire associé.</p>
+    </div>
+    <!-- Sécurisé -->
+    <div class="flex flex-col items-center space-y-4">
+      <div class="text-[rgb(0,0,100)] text-4xl">
+        <i class="bi bi-lightning-charge"></i>
+      </div>
+      <h3 class="text-2xl font-bold text-[rgb(0,0,100)]">Rapidité</h3>
+      <p class="text-gray-700 max-w-sm">Processus 100% digital en moins de 24h à réception des fonds, recevez votre attestation de dépôt de capital.</p>
+    </div>
+  </div>
+</section>
+
+  
+<!-- IFRAME -->
+<section id="formulaire" class="w-full h-screen bg-[rgb(0,0,100)]">
+    <iframe src="https://capital.deepblock.fr/english/submit-company"
+            class="w-full h-full border-none"
+            allowfullscreen>
+    </iframe>
+  </section>
+  
+
+    <!-- SECTION FAQ -->
+        <section id="faq-section" class="w-full mx-auto py-20 px-10 bg-gray-100">
+    <!-- Titre centré -->
+    <div class="text-center mb-12">
+        <h2 class="text-5xl font-extrabold text-gray-900">FAQ</h2>
+    </div>
+
+    <div class="max-w-4xl mx-auto space-y-8">
+        <div class="faq-item border-b border-gray-400">
+            <button class="faq-question w-full flex justify-between items-center px-6 py-5 bg-white text-black font-bold text-2xl focus:outline-none">
+                <span>Qu’est-ce qu’un dépôt ou augmentation de capital ?</span>
+                <svg class="faq-icon w-6 h-6 transition-transform transform rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+            <div class="faq-answer px-6 py-4 text-lg text-gray-700">
+                Le dépôt de capital est l’opération initiale de versement des fonds constituant le capital social de l’entreprise, tandis que l’augmentation de capital est une opération ultérieure visant à accroître ce capital, soit par apport de nouvelles ressources, soit par incorporation de réserves ou d’apports en nature, suivant une procédure encadrée par la loi et les statuts de la société.
+            </div>
+        </div>
+
+        <div class="faq-item border-b border-gray-400">
+            <button class="faq-question w-full flex justify-between items-center px-6 py-5 bg-white text-black font-bold text-2xl focus:outline-none">
+                <span>A quel moment dois-je effectuer le dépôt de capital ?</span>
+                <svg class="faq-icon w-6 h-6 transition-transform transform rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+            <div class="faq-answer px-6 py-4 text-lg text-gray-700">
+                Après la rédaction de vos statuts dans lesquels est indiqué le montant de ce dernier, vous devez « obligatoirement » détenir une attestation de dépôt de capital pour déposer votre dossier auprès du Guichet Unique de l’INPI. Sans cette attestation  qui vous sera demandé, impossible d’obtenir le KBIS qui est la carte d’identité de votre entreprise.
+            </div>
+        </div>
+
+        <div class="faq-item border-b border-gray-400">
+            <button class="faq-question w-full flex justify-between items-center px-6 py-5 bg-white text-black font-bold text-2xl focus:outline-none">
+                <span>Comment puis-je effectuer le ou les versements ?</span>
+                <svg class="faq-icon w-6 h-6 transition-transform transform rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+            <div class="faq-answer px-6 py-4 text-lg text-gray-700">
+                L’opération se réalise soit par virement bancaire de type SEPA pour la Euro, soit par Carte Bancaire hors zone Euro. Toutes les informations, sont communiquées lors du dépôt de votre demande par courriel.<br><br>Chaque actionnaire de votre entreprise en création, recevra le message par courriel pour réaliser le transfert des fonds selon le montant individuel mentionné dans les statuts.
+            </div>
+        </div>
+
+        <div class="faq-item border-b border-gray-400">
+            <button class="faq-question w-full flex justify-between items-center px-6 py-5 bg-white text-black font-bold text-2xl focus:outline-none">
+                <span>Comment débloquer le capital déposé ?</span>
+                <svg class="faq-icon w-6 h-6 transition-transform transform rotate-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </button>
+            <div class="faq-answer px-6 py-4 text-lg text-gray-700">
+                Une fois votre KBIS obtenu, il vous faut ouvrir un compte bancaire en Euros dans l’établissement de votre choix et à réception de votre IBAN (RIB), vous nous envoyez les 2 fichiers : KBIS + IBAN et la libération du capital se réalise sous 24h.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION PRÉSENTATION DU PRÉSIDENT -->
+<section class="w-full bg-white py-20 px-6 md:px-20">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+    
+    <!-- Photo du Président + Légende -->
+    <div class="w-full flex flex-col items-center">
+      <img src="/img/president.png" alt="Président de Deepblock" class="w-80 h-auto object-cover rounded-full">
+      <div class="mt-4 text-center">
+        <p class="text-lg font-semibold text-gray-800">Christophe LEMEE</p>
+        <p class="text-sm text-gray-500 italic">Président</p>
+      </div>
+    </div>
+
+    <!-- Texte de présentation -->
+    <div class="text-gray-700 text-lg leading-relaxed space-y-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-[rgb(0,0,100)] leading-tight">
+        Faciliter l'accès au dépôt de capital pour les entrepreneurs étrangers souhaitant établir ou développer leur entreprise en France.
+      </h2>
+
+      <p class="text-justify">
+        De nombreux entrepreneurs étrangers rencontrent des obstacles majeurs lorsqu'il s'agit de créer ou d'augmenter le capital de leur société en France.
+        <img src="/img/visuel.jpg" alt="Illustration Deepblock"
+     class="w-1/2 max-w-xs float-right ml-6 mb-6 rounded-lg shadow-lg">
+        Entre les réglementations complexes, la langue, et l'accès aux institutions financières, le chemin vers le succès peut paraître semé d'embûches. 
+        Ces difficultés limitent l'innovation et la diversité économique en France.
+      </p>
+
+      <p class="text-justify">
+        Notre cible comprend les entrepreneurs étrangers, les startups, ainsi que les PME qui souhaitent s'implanter ou se développer en France. 
+        Avec une économie française dynamique et un écosystème entrepreneurial en plein essor, le potentiel de croissance est immense.
+      </p>
+
+      <p class="text-gray-800 font-medium">
+        Contactez-nous dès aujourd'hui pour en savoir plus et commencer votre aventure entrepreneuriale avec 
+        <span class="text-[rgb(0,0,100)] font-semibold">deepblock</span> !
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION AVIS CLIENTS -->
+<section id="customer-reviews" class="w-full mx-auto py-20 px-10 bg-gray-100">
+  <div class="text-center mb-12">
+    <h2 class="text-5xl font-extrabold text-gray-900">Ce que disent nos utilisateurs</h2>
+  </div>
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+    <!-- Fonction étoile pleine -->
+    <svg style="display:none;">
+      <symbol id="full-star" viewBox="0 0 20 20">
+        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 
+        3.97a1 1 0 00.95.69h4.174c.969 0 1.371 
+        1.24.588 1.81l-3.38 2.455a1 1 0 
+        00-.364 1.118l1.287 3.97c.3.921-.755 
+        1.688-1.538 1.118l-3.38-2.455a1 1 
+        0 00-1.176 0l-3.38 2.455c-.783.57-1.838-.197-1.538-1.118l1.287-3.97a1 
+        1 0 00-.364-1.118L2.05 
+        9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 
+        1 0 00.95-.69l1.287-3.97z" />
+      </symbol>
+      <symbol id="half-star" viewBox="0 0 20 20">
+        <defs>
+          <linearGradient id="halfGrad">
+            <stop offset="50%" stop-color="currentColor" />
+            <stop offset="50%" stop-color="transparent" stop-opacity="1" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#halfGrad)" d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 
+        3.97a1 1 0 00.95.69h4.174c.969 0 1.371 
+        1.24.588 1.81l-3.38 2.455a1 1 0 
+        00-.364 1.118l1.287 3.97c.3.921-.755 
+        1.688-1.538 1.118l-3.38-2.455a1 1 
+        0 00-1.176 0l-3.38 2.455c-.783.57-1.838-.197-1.538-1.118l1.287-3.97a1 
+        1 0 00-.364-1.118L2.05 
+        9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 
+        1 0 00.95-.69l1.287-3.97z" />
+      </symbol>
+    </svg>
+
+    <!-- AVIS 1 -->
+    <div class="review-item bg-white p-6 rounded-lg shadow-lg">
+      <div class="flex items-center mb-4">
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900">Utilisateur au Maroc</h3>
+          <div class="flex space-x-1">
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+          </div>
+        </div>
+      </div>
+      <p class="text-gray-700">Un service sans équivalent, même les néo-banques peuvent revoir leur process. Bravo à toute l’équipe !</p>
+    </div>
+
+    <!-- AVIS 2 -->
+    <div class="review-item bg-white p-6 rounded-lg shadow-lg">
+      <div class="flex items-center mb-4">
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900">Utilisateur en France</h3>
+          <div class="flex space-x-1">
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" viewBox="0 0 20 20">
+              <defs>
+                <linearGradient id="half">
+                  <stop offset="50%" stop-color="currentColor" />
+                  <stop offset="50%" stop-color="transparent" stop-opacity="1" />
+                </linearGradient>
+              </defs>
+              <path fill="url(#half)" d="M9.049 2.927c.3-.921 1.603-.921 
+              1.902 0l1.286 3.97a1 1 0 
+              00.95.69h4.174c.969 0 1.371 
+              1.24.588 1.81l-3.38 
+              2.455a1 1 0 00-.364 1.118l1.287 
+              3.97c.3.921-.755 
+              1.688-1.538 1.118l-3.38-2.455a1 1 0 
+              00-1.176 0l-3.38 2.455c-.783.57-1.838-.197-1.538-1.118l1.287-3.97a1 
+              1 0 00-.364-1.118L2.05 
+              9.397c-.783-.57-.38-1.81.588-1.81h4.174a1 
+              1 0 00.95-.69l1.287-3.97z" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <p class="text-gray-700">Facile et sécurisé, respect des engagements, cela change avec les tous les autres services en ligne !</p>
+    </div>
+
+    <!-- AVIS 3 -->
+    <div class="review-item bg-white p-6 rounded-lg shadow-lg">
+      <div class="flex items-center mb-4">
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900">Utilisateur en Lettonie</h3>
+          <div class="flex space-x-1">
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+          </div>
+        </div>
+      </div>
+      <p class="text-gray-700">Service exceptionnel et équipe support incroyable et en Anglais !</p>
+    </div>
+
+    <!-- AVIS 4 -->
+    <div class="review-item bg-white p-6 rounded-lg shadow-lg">
+      <div class="flex items-center mb-4">
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900">Utilisateur en Chine</h3>
+          <div class="flex space-x-1">
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+            <svg class="w-3 h-3 text-yellow-400" fill="currentColor"><use href="#full-star"/></svg>
+          </div>
+        </div>
+      </div>
+      <p class="text-gray-700">Incroyable, j’ai pu obtenir mon attestation en moins de 24h, mais comment font t-il ?</p>
+    </div>
+  </div>
+</section>
+
+<!-- SEPARATION IMAGE -->
+<section id="separator-section" class="w-full bg-gray-100">
+    <img src="img/footer-separator.png" alt="Séparateur de pied de page" class="w-full">
+</section>
+
+<footer id="footer" class="bg-[rgb(0,0,100)] text-white py-10 px-6 md:px-20 flex flex-col md:flex-row justify-between items-start">
+    <!-- Colonne gauche (Contact) -->
+    <div class="mb-6 md:mb-0">
+        <h2 class="footer-title text-[rgb(216,252,148)]">Prêts à vous lancer ?</h2>
+        <p class="footer-text">Discutons-en</p>
+        <p class="footer-text mt-2">+33 7 81 35 61 15</p>
+        <p class="footer-text">contact@deepblock.eu</p>
+        <button class="footer-button mt-4 bg-[rgb(216,252,148)] text-[rgb(0,0,100)] px-6 py-2 rounded-lg">
+            Contactez-nous
+        </button><br><br><br>
+
+        <!-- Icônes Réseaux -->
+        <div class="flex space-x-6 mt-8 text-[rgb(216,252,148)] text-3xl">
+            <a href="https://www.linkedin.com/company/deepblock" target="_blank" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://www.tiktok.com/@deepblock" target="_blank" aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="https://twitter.com/deepblock" target="_blank" aria-label="Twitter">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://wa.me/33781356115" target="_blank" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Colonne droite (Navigation + Logo) -->
+    <div class="flex flex-col items-end">
+        <img src="/img/Logo.svg" alt="deepblock" class="w-48 mb-6">
+        <nav class="footer-nav text-right space-y-2">
+            <a href="#" class="block hover:text-[#B3FF6E]">Services</a>
+            <a href="#" class="block hover:text-[#B3FF6E]">Technologies</a>
+            <a href="#" class="block hover:text-[#B3FF6E]">Ressources</a>
+            <a href="#" class="block hover:text-[#B3FF6E]">Actualités</a>
+            <a href="#" class="block hover:text-[#B3FF6E]">Nous connaître</a>
+        </nav><br><br>
+        <a href="#" class="footer-copyright mt-6 text-xs hover:text-[#B3FF6E]">INFORMATIONS LÉGALES</a>
+    </div>
+</footer>
+
+<div class="bg-[rgb(0,0,100)] text-center text-white py-4 text-xs">
+    © deepblock SAS 2025. Tous droits réservés. | 69 Place du Docteur Félix Lobligeois 75017 Paris (France)
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
